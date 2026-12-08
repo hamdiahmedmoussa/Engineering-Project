@@ -1,0 +1,15 @@
+# Arduino / PlatformIO
+build/
+.pio/
+*.hex
+*.elf
+*.bin
+
+# Éditeurs / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Office temporaires
+~$*
