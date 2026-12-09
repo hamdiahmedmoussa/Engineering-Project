@@ -1,0 +1,6 @@
+# Python 3.9 à 3.12 (MediaPipe ne supporte pas toujours la dernière version de Python)
+opencv-python>=4.8
+mediapipe==0.10.14
+numpy>=1.24
+pyserial>=3.5
+pytest>=7  # pour les tests uniquement

@@ -13,3 +13,9 @@ Thumbs.db
 
 # Office temporaires
 ~$*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/

@@ -23,6 +23,18 @@ et réveille le conducteur peut sauver des vies.
 | F7 | (Option) Afficher l'état sur un écran LCD I2C 16×2. |
 | F8 | (Option) Commander un relais (ex. feux de détresse / ralentissement). |
 
+### Exigences de la version 2
+
+| Réf. | Exigence |
+|---|---|
+| F9 | Détecter par caméra et IA : yeux fermés (EAR), bâillements (MAR), tête qui tombe, PERCLOS. |
+| F10 | Calibrer automatiquement le seuil de fermeture des yeux pour chaque conducteur. |
+| F11 | Fusionner IR et IA ; se replier sur l'IR si l'IA ne répond plus (> 2 s). |
+| F12 | Niveau 3 (arrêt sécurisé) : inattention ≥ 5 s → décélération progressive jusqu'à l'arrêt de la maquette + feux de détresse. |
+| F13 | Envoyer un SMS d'urgence avec la position GPS lors d'un arrêt sécurisé. |
+| F14 | Calculer un score de fatigue (bâillements, PERCLOS, avertissements) ; conseiller une pause et abaisser les seuils. |
+| F15 | Autoriser le redémarrage uniquement véhicule arrêté, yeux ouverts, appui long de 3 s. |
+
 ## 3. Contraintes non fonctionnelles
 
 - Temps de réaction < 100 ms après dépassement d'un seuil.
@@ -58,6 +70,10 @@ et réveille le conducteur peut sauver des vies.
 3. Yeux fermés 4 s → alarme niveau 2, maintenue après réouverture.
 4. Appui sur le bouton → arrêt de l'alarme.
 5. Conditions de lumière variées (jour, nuit, soleil direct) → vérifier la fiabilité du capteur IR.
+6. (v2) Yeux fermés 6 s → arrêt progressif de la maquette en ~4 s, feux de détresse, SMS reçu avec lien GPS.
+7. (v2) Bâillements répétés → message « Faites une pause » et seuils abaissés.
+8. (v2) Débrancher le module IA → message « IA perdue », le capteur IR continue à fonctionner.
+9. (v2) Tête penchée en avant > 20° pendant 3 s → alarme.
 
 ## 7. Livrables
 
