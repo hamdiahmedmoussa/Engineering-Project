@@ -38,7 +38,7 @@ Détails et justification de chaque amélioration : [`docs/ameliorations.md`](do
 
 | Dossier | Contenu |
 |---|---|
-| [`docs/`](docs/) | Cahier des charges, planning, rapport |
+| [`docs/`](docs/) | Cahier des charges, améliorations, liste d'achats, rapport |
 | [`hardware/`](hardware/) | Composants et câblage (v1 et v2) |
 | [`firmware/`](firmware/) | Code Arduino : `driver_drowsiness_alert` (v1), `driver_drowsiness_alert_v2` (v2) |
 | [`ai/`](ai/) | Module IA Python (caméra, MediaPipe, OpenCV) |
